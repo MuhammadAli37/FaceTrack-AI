@@ -1,0 +1,22 @@
+test_consecutive_frames_and_reset (test_core.StabilityTests.test_consecutive_frames_and_reset) ... ok
+test_attendance_daily_dedup (test_core.StorageTests.test_attendance_daily_dedup) ... ok
+test_attendance_requires_existing_person (test_core.StorageTests.test_attendance_requires_existing_person) ... ok
+test_deletion_removes_images_and_model (test_core.StorageTests.test_deletion_removes_images_and_model) ... ok
+test_different_people_same_day (test_core.StorageTests.test_different_people_same_day) ... ok
+test_duplicate_name_rejected (test_core.StorageTests.test_duplicate_name_rejected) ... ok
+test_enrollment_persists (test_core.StorageTests.test_enrollment_persists) ... ok
+test_incomplete_samples_rejected (test_core.StorageTests.test_incomplete_samples_rejected) ... ok
+test_invalid_id_rejected (test_core.StorageTests.test_invalid_id_rejected) ... ok
+test_invalid_png_rejected (test_core.StorageTests.test_invalid_png_rejected) ... ok
+test_model_staleness_and_integrity (test_core.StorageTests.test_model_staleness_and_integrity) ... ok
+test_unsafe_name_rejected (test_core.StorageTests.test_unsafe_name_rejected) ... ok
+test_model_train_save_and_predict (test_vision.VisionTests.test_model_train_save_and_predict) ... skipped 'OpenCV contrib not installed'
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.012s
+
+OK (skipped=1)
+
+Testing environment: Python 3.12.16, no webcam, no OpenCV contrib package available.
+An attempted OpenCV install failed because the configured package source returned no matching versions.
+Vision pipeline and desktop webcam UI require local verification after dependency installation.
